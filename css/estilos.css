@@ -1,0 +1,161 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(1, 1, 59);
+    background-image: url(./fondo.jpeg);
+    background-repeat: repeat;
+    background-size: auto;
+    width: 100%;
+    height: 100%;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.padre {
+    width: 90%;
+    margin: 10px auto;
+    border: 6px solid rgb(12, 0, 0);
+    background-color: rgb(192, 192, 192);
+    border-radius: 10px;
+}
+
+header {
+    background-color: rgb(192, 192, 192);
+}
+
+.tabla-header {
+  
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.logo {
+    width: 60px;
+    padding: 5px;
+    vertical-align: top;
+    font-size: 10px;
+}
+@font-face {
+  font-family: "Rage cursiva";
+  src: url("../fonts/RAGE.TTF") format("truetype");
+}
+.titulo {
+    background-color: rgb(5, 0, 0);
+    color: rgb(255, 255, 253);
+    font-size: 50px;
+        font-family: "Rage cursiva", cursive;
+        font-size: 80px;
+  text-shadow: 2px 2px 5px black;
+    text-align: center;
+    padding: 5px;
+}
+
+nav {
+    width: 87%;
+    min-height: 60px;
+    background-color: rgb(255, 215, 0);
+    padding: 4px;
+    
+}
+
+.tabla-menu {
+    text-align: center;
+    border-collapse: separate;
+    border-spacing: 52px 0;
+}
+
+.caja {
+    display: block;
+    width: 125px;
+    min-height: 55px;
+    padding: 8px 5px;
+    border: 8px outset rgb(5, 5, 5);
+    border-radius: 5px;
+    background-color: rgb(192, 192, 192);
+    text-align: center;
+    color: rgb(12, 12, 12);
+    font-size: 12px;
+    box-shadow: 2px 2px 3px gray;
+    font-family: 'Times New Roman', Times, serif;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.caja:hover {
+    background-color: rgb(255, 215, 0);
+}
+
+section {
+    background-color: rgb(255, 254, 254);
+    min-height: 25px;
+    border-bottom: 3px solid rgb(5, 0, 0);
+    font-size: 15px;
+    width: 100%;
+}
+
+section p {
+    padding-left: 5px;
+}
+
+footer {
+    background-color: rgb(158, 4, 4);
+    height: 55px;
+    text-align: center;
+    padding-top: 18px;
+}
+.home{
+    height: 60px;
+    right: 50px;
+     border-radius: 15px;
+     border: 2px outset rgb(0, 0, 7);
+}
+.foto{
+height: 250px;
+right: 250px;
+border-radius: 10%;
+text-align: center;
+
+}
+.foto1{
+height: 400px;
+border-radius: 10%;
+right: 400px;
+}
+.tabla2{
+    border: 4;
+}
+.logotipo{
+    right: 110px;
+    height: 110px;
+}
+.tablabio{
+        margin: 10px auto;
+    border-collapse: collapse; 
+    font-size: 15px;
+}
+.pequeño{
+right: 30px;
+    height: 30px;
+
+font-size: 20px;
+}
+.foto2{
+height: 400px;
+border-radius: 10%;
+right: 400px;
+}
+.foto3{
+height: 100px;
+border-radius: 10%;
+right: 100px;
+text-align: center;
+}
+.foto4{
+height: 350px;
+border-radius: 10%;
+right: 250px;
+text-align: center;
+}
